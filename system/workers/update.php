@@ -769,7 +769,7 @@ class YellowUpdate {
             $expire = $this->yellow->toolbox->getFileModified($fileNameMaintained) + 60*10;
             if ($expire<=time()) {
                 $url = $this->yellow->system->get("updateMaintainedeUrl");
-                if ($url=="auto") $url = "https://raw.githubusercontent.com/annaesvensson/yellow/main/system/extensions/update-maintained.ini";
+                if ($url=="auto") $url = "https://raw.githubusercontent.com/annaesvensson/yellow/refs/heads/main/system/extensions/yellow-update-maintained.ini";
                 list($statusCode, $fileData) = $this->getExtensionFile($url);
                 if ($statusCode==200 && !$this->yellow->toolbox->writeFile($fileNameMaintained, $fileData)) {
                     $statusCode = 500;
