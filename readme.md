@@ -10,7 +10,7 @@ Download one file, unzip it and copy everything to your web server. Your website
 
 ## How to get contribute
 
-You can find core functionality in the [core](https://github.com/annaesvensson/yellow-core) and everything else in extensions. Imagine what the user wants to do and what would make their life easier. Ask yourself, do I need this, do I want this, can I make this better? Remember to focus on people. Not on technical details and lots of features. For sophisticated extensions there's an API for developers and designers. [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
+Imagine what the user wants to do and what would make their life easier. Ask yourself, do I need this, do I want this, can I make this better? Remember to focus on people. Not on technical details and lots of features. For sophisticated extensions there's an API for developers and designers. [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
 
 ## Acknowledgements
 
