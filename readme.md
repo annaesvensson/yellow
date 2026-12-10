@@ -6,7 +6,7 @@ Yellow is for people who make small websites.
 
 ## How to get started
 
-Download one file, unzip it and copy everything to your web server. Your website is immediately available. The most important things are included. You can add more later. There are extensions with additional features, languages and themes that you can install. [Get started](https://github.com/annaesvensson/yellow-install), [manage extensions](https://github.com/annaesvensson/yellow-update) and [browse websites](https://github.com/schulle4u/awesome-yellow).
+Download one file, unzip it and copy everything to your web server. Your website is immediately available. The most important things are included. You can add more later. There are extensions with additional features, languages and themes that you can install. [Get started](https://github.com/annaesvensson/yellow-install#how-to-get-started), [manage extensions](https://github.com/annaesvensson/yellow-update) and [browse websites](https://github.com/schulle4u/awesome-yellow).
 
 ## How to contribute
 
