@@ -2,7 +2,7 @@
 // Swedish extension, https://github.com/annaesvensson/yellow-swedish
 
 class YellowSwedish {
-    const VERSION = "1.0.5";
+    const VERSION = "1.0.6";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -44,7 +44,6 @@ class YellowSwedish {
             "ContactStatusInvalid: Vänligen ange en giltig email.",
             "ContactStatusReview: Vänligen ta bort länkar från meddelandet.",
             "ContactStatusDone: Ditt mail har nu skickats. Tack!",
-            "CopenhagenDescription: Copenhagen är ett vackert tema. Tillägg för Yellow.",
             "CoreDescription: Kärnfunktionalitet på din webbplats. Tillägg för Yellow.",
             "CoreNavigation: Huvud",
             "CorePagination: Sidbyte",
@@ -213,14 +212,12 @@ class YellowSwedish {
             "EditMenuLogout: Logga ut",
             "EditYellowUrl: https://github.com/annaesvensson/yellow",
             "EditYellowHelpUrl: https://mayberg.se/yellow-content-management-system",
-            "EmojiDescription: Massor och massor av emoji. Tillägg för Yellow.",
             "EnglishDescription: Engelska språket. Tillägg för Yellow.",
             "FeedDescription: Feed med senaste ändringarna. Tillägg för Yellow.",
             "FrenchDescription: Franska språket. Tillägg för Yellow.",
             "GalleryDescription: Bildgalleri med popup. Tillägg för Yellow.",
             "GenerateDescription: Generera en statisk webbplats. Tillägg för Yellow.",
             "GermanDescription: Tyska språket. Tillägg för Yellow.",
-            "HelpDescription: Dokumentation av grunderna. Tillägg för Yellow.",
             "HighlightDescription: Markera kodblock. Tillägg för Yellow.",
             "HungarianDescription: Ungerska språket. Tillägg för Yellow.",
             "IconDescription: Ikoner och symboler. Tillägg för Yellow.",
@@ -236,7 +233,7 @@ class YellowSwedish {
             "InstallExtensionWiki: Liten wiki",
             "InstallButton: Installera",
             "InstallHomeTitle: Hem",
-            "InstallHomeText: [image photo.jpg Exempel rounded]\\n\\n[edit - Du kan redigera den här sidan] eller använda en textredigerare. [Få hjälp](https://mayberg.se/yellow-content-management-system).",
+            "InstallHomeText: [image photo.jpg Exempel]\\n\\n[edit - Du kan redigera den här sidan] eller använda en textredigerare.",
             "InstallDefaultTitle: Sida",
             "InstallDefaultText: Detta är en ny sida.",
             "InstallBlogTitle: Bloggsida",
