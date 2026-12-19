@@ -2,7 +2,7 @@
 // Swedish extension, https://github.com/annaesvensson/yellow-swedish
 
 class YellowSwedish {
-    const VERSION = "1.0.6";
+    const VERSION = "1.0.7";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -74,6 +74,7 @@ class YellowSwedish {
             "DraftDescription: Stöd för draftsidor. Tillägg för Yellow.",
             "DraftPageError: Vänligen logga in.",
             "EditDescription: Redigera din webbplats i en webbläsare. Tillägg för Yellow.",
+            "EditDefaultLabel: Redigera",
             "EditLoginTitle: Välkommen",
             "EditLoginEmail: Email:",
             "EditLoginPassword: Lösenord:",
