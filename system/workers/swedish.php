@@ -231,6 +231,8 @@ class YellowSwedish {
             "InstallBlogText: Detta är en ny bloggsida.",
             "InstallWikiTitle: Wikisida",
             "InstallWikiText: Detta är en ny wikisida.",
+            "InstallFooterTitle: Sidfot",
+            "InstallFooterText: Copyright © Yellow",
             "InstallExampleImage: Detta är en exempelbild",
             "ItalianDescription: Italienska språket. Tillägg för Yellow.",
             "MaintainDescription: Göra, förbättra och underhålla tillägg. Tillägg för Yellow.",
