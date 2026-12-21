@@ -10,7 +10,7 @@ Download one file, unzip it and copy everything to your web server. Your website
 
 ## How to contribute
 
-Imagine what the user wants to do and what would make their life easier. Ask yourself, do I need this, do I want this, can I make this better? Remember to focus on people. Not on technical details and lots of features. For sophisticated extensions there's an API for developers and designers. [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
+Imagine what the user wants to do and what would make their life easier. Ask yourself, do I need this, do I want this, can I make this better? Remember to focus on people. Not on technical details and lots of features. For sophisticated extensions there's an API for developers and designers. [Make a new extension](https://github.com/annaesvensson/yellow-maintain) and [help with open tasks](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-task-list.md).
 
 ## Acknowledgements
 
